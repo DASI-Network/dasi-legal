@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DASI Wallet Privacy Policy</title>
+<meta name="robots" content="index,follow">
+<style>
+:root { color-scheme: light dark; --fg: #1d1d1f; --muted: #5f6368; --bg: #ffffff; --line: #e4e4e7; --accent: #ff6a00; }
+@media (prefers-color-scheme: dark) { :root { --fg: #ececee; --muted: #a1a1aa; --bg: #121214; --line: #2c2c31; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header { border-bottom: 1px solid var(--line); }
+.bar { max-width: 760px; margin: 0 auto; padding: 18px 24px; font-weight: 700; letter-spacing: .02em; }
+.bar span { color: var(--accent); }
+main { max-width: 760px; margin: 0 auto; padding: 32px 24px 64px; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 1.15rem; margin: 2.2rem 0 .5rem; }
+p, li { margin: .6rem 0; }
+ul { padding-left: 1.3rem; }
+.meta { color: var(--muted); font-size: .92rem; margin-bottom: 1.5rem; }
+a { color: var(--accent); }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
+footer div { max-width: 760px; margin: 0 auto; padding: 20px 24px; }
+</style>
+</head>
+<body>
+<header><div class="bar"><span>DASI</span> WALLET</div></header>
+<main>
+<h1>DASI Wallet Privacy Policy</h1>
+<p class="meta">Last updated: 2 December 2026. Published by DASI Labs LTD ("DASI Labs", "we", "us"). Contact: <a href="mailto:hello@dasilabs.com">hello@dasilabs.com</a> (general and privacy questions) or <a href="mailto:dev@dasi.network">dev@dasi.network</a> (technical support)</p>
+<h2>1. Summary</h2>
+<p>DASI Wallet is a browser extension for managing accounts on the DASI Network. It runs in your browser. We do not operate a server for it, we do not hold accounts for you, and we do not collect, sell or share personal data. Your recovery phrase, private keys and password never leave your device. To work, the wallet connects to DASI network nodes and, while automatic token detection is on, to the DASI explorer, both operated by DASI Labs.</p>
+<h2>2. Information stored on your device</h2>
+<p>The following is stored in your browser and nowhere else:</p>
+<ul>
+<li><strong>Your wallet vault.</strong> Your recovery phrase and any imported account keys, including validator keys, encrypted with your wallet password (scrypt key derivation and AES-GCM encryption). We cannot read it and cannot recover it for you. A validator key, once imported, cannot be exported again.</li>
+<li><strong>Wallet data.</strong> Settings, account names, the list of websites you have connected, the tokens you added or the wallet found for your accounts, the tokens you hid, and a local record of your transactions and last-known balances.</li>
+<li><strong>Session data.</strong> While the wallet is unlocked, decrypted keys are held in your browser's memory, including the extension's session storage, which is not written to disk. They are cleared when the wallet locks or the browser closes.</li>
+</ul>
+<p>Removing the extension deletes this data. Your recovery phrase is the only way to restore your accounts, so keep it safe and offline.</p>
+<h2>3. Information sent over the network</h2>
+<p><strong>DASI network nodes.</strong> To show balances, read token information and send transactions, the wallet sends requests to DASI network nodes. These requests contain public blockchain information: your account addresses, token contract addresses, transaction hashes and the signed transactions you choose to send. The node operator can see these, together with your IP address, as with any web request.</p>
+<p><strong>DASI explorer.</strong> If "Detect tokens automatically" is on (it is on by default and can be turned off in Settings), the wallet asks the DASI explorer which tokens your account address holds and which token transfers your address has sent or received, so it can list them and show them in Activity. These requests contain your account address, and the explorer can see your IP address. Some tokens have a picture; the wallet loads it only from the explorer or from DASI websites, and that site can see your IP address. The wallet then reads each token's name, symbol, decimals and your balance from the network nodes. When the setting is off, the wallet makes no request to the explorer for tokens, transfers or pictures. Links to the explorer in the wallet open only when you click them.</p>
+<p><strong>Websites and dApps.</strong> The wallet adds a provider object (window.dasi) to web pages so that sites can ask to connect to your wallet. It does not read or collect page content. A site learns your address only if you approve the connection, and nothing is signed or sent without your approval in a separate window. You can disconnect any site in Settings.</p>
+<p><strong>What is never sent.</strong> Your recovery phrase, private keys, keystore files and passwords are never sent anywhere.</p>
+<h2>4. Camera and clipboard</h2>
+<p>The QR scanner uses your camera only while you have the scanner open. Images are processed on your device and are not stored or sent. The wallet writes to your clipboard only when you press a Copy button.</p>
+<h2>5. Analytics, advertising and third parties</h2>
+<p>The wallet does not use analytics, advertising or tracking, and does not send data to any third party. It communicates only with the DASI network nodes and the DASI explorer described above.</p>
+<h2>6. The public blockchain</h2>
+<p>Transactions on the blockchain are public and permanent. Addresses, balances and transfers can be viewed by anyone and cannot be deleted by us or by you.</p>
+<h2>7. Your choices and retention</h2>
+<p>We do not hold your personal data, so there is nothing for us to retain, export or delete on your behalf. You control what the wallet stores: you can turn off automatic token detection, hide or remove tokens, disconnect websites, lock the wallet, and remove the extension at any time to delete all wallet data from your browser.</p>
+<h2>8. Security</h2>
+<p>Keys are generated and used on your device, and accounts use post-quantum ML-DSA-65 signatures. The wallet checks the network's chain ID and genesis hash and refuses to operate on a different network. No software is free of risk, and this wallet is early software for a test network. Use testnet funds only.</p>
+<h2>9. Children</h2>
+<p>The wallet is not directed at children under 13 and does not knowingly collect data from anyone.</p>
+<h2>10. Changes to this policy</h2>
+<p>If this policy changes, we will publish the new version with an updated date. Continued use of the wallet after a change means you accept the updated policy.</p>
+<h2>11. Contact</h2>
+<p>DASI Labs LTD</p>
+<p>General and privacy questions: <a href="mailto:hello@dasilabs.com">hello@dasilabs.com</a></p>
+<p>Technical support: <a href="mailto:dev@dasi.network">dev@dasi.network</a></p>
+</main>
+<footer><div>&copy; DASI Labs LTD &middot; <a href="mailto:hello@dasilabs.com">hello@dasilabs.com</a> &middot; <a href="mailto:dev@dasi.network">dev@dasi.network</a></div></footer>
+</body>
+</html>
